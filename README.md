@@ -1,28 +1,49 @@
 # 🌱 Smart Plant Monitoring System
 
-## 📌 Overview
-A smart plant monitoring system designed to explore how technology can help monitor plant health and improve plant care through IoT concepts.
+An Arduino-based plant monitoring system that monitors soil moisture, temperature, humidity, and light conditions to help maintain a healthy environment for plants.
 
-## 🎯 Objectives
-- Monitor soil moisture levels.
-- Understand environmental conditions.
-- Identify when a plant needs watering.
-- Explore smart monitoring and automation.
+## 🔧 Hardware Used
 
-## ⚙️ Features
-- Soil moisture monitoring concept
-- Plant-care status indication
-- Smart watering logic
-- IoT-based system design
+- Arduino Uno
+- Soil Moisture Sensor
+- DHT11 Temperature & Humidity Sensor
+- LDR Light Sensor
+- Buzzer
+
+## 📊 Monitoring Features
+
+- 🌱 Soil moisture monitoring
+- 🌡️ Temperature measurement
+- 💧 Humidity monitoring
+- ☀️ Light intensity detection
+- 🔔 Buzzer alerts for specific conditions
+
+## ⚙️ How It Works
+
+Sensors collect environmental data and send it to the Arduino Uno. The Arduino processes the readings and responds according to the programmed conditions. The buzzer provides alerts when certain conditions are detected.
 
 ## 🛠️ Technologies
-- Python
-- IoT Concepts
-- Sensor Simulation / Hardware (specify what you actually used)
 
-## 📊 System Status
-Project documentation and development in progress.
+- Arduino Uno
+- Arduino IDE
+- Embedded C/C++
+- Sensor-based monitoring
 
-## 👨‍💻 Author
-An aspiring Robotics & IoT developer exploring automation and smart systems.# Smart-Plant-sys.
-A smart plant monitoring system exploring soil moisture monitoring, environmental data, and intelligent plant-care automation using IoT concepts.
+## 🎯 Project Goal
+
+To explore how electronics and automation can help monitor plant conditions and support better plant care.
+
+## 📷 Project Images
+
+Images of the physical prototype will be added here.
+
+## 🚀 Future Improvements
+
+- Automatic irrigation
+- Wireless monitoring
+- Mobile dashboard
+- Data logging
+
+---
+**Project Type:** Hardware / IoT  
+**Status:** Built
